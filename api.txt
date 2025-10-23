@@ -1,1 +1,2 @@
 API feature started
+Added GET endpoint
